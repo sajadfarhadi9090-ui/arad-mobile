@@ -1,0 +1,9 @@
+{
+  "name": "dahom-edu",
+  "version": "1.0.0",
+  "description": "کلاس دهم - پایگاه جامع مطالب آموزشی پایه دهم متوسطه",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp -r static/* dist/ && cp index.html dist/"
+  }
+}
